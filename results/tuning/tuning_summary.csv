@@ -1,0 +1,4 @@
+Model,Best Parameters,Cross Validation F1
+Naive Bayes,{'classifier__alpha': 0.1},0.9366753904853334
+Logistic Regression,{'classifier__C': 100},0.9375387936312489
+Linear SVM,{'classifier__C': 10},0.9379120428922721

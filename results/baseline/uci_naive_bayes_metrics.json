@@ -1,0 +1,21 @@
+{
+  "model": "Multinomial Naive Bayes",
+  "train_source": "uci",
+  "test_source": "uci",
+  "train_records": 4144,
+  "test_records": 1013,
+  "accuracy": 0.9693978282329714,
+  "precision": 1.0,
+  "recall": 0.75,
+  "f1": 0.8571428571428571,
+  "confusion_matrix": [
+    [
+      889,
+      0
+    ],
+    [
+      31,
+      93
+    ]
+  ]
+}
